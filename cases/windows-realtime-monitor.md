@@ -1,6 +1,6 @@
 # WindowsRealtimeMonitor — мониторинг Windows-машин
 
-[Все проекты](../README.md)
+[Все проекты](../README.md) · [English](windows-realtime-monitor.en.md)
 
 Прототип системы мониторинга: агент собирает телеметрию, сервер хранит актуальное состояние, настольный dashboard показывает метрики машин.
 
